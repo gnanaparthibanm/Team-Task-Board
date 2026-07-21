@@ -97,7 +97,7 @@ task management eg/
 ## Prerequisites
 
 - **Node.js** v18 or higher
-- **PostgreSQL** v14 or higher (local install or a hosted instance like Render, Supabase, Neon)
+- **PostgreSQL** v14
 - **npm** v9 or higher
 
 ---
